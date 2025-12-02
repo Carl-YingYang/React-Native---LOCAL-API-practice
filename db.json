@@ -1,0 +1,28 @@
+{
+  "Products": [
+    {
+      "id": "1",
+      "Name": "Piattos",
+      "Category": "Snack",
+      "Price": 20
+    },
+    {
+      "id": "2",
+      "Name": "Nova",
+      "Category": "Snack",
+      "Price": 22
+    },
+    {
+      "id": "3",
+      "Name": "MangJuan",
+      "Category": "Snack",
+      "Price": 17
+    },
+    {
+      "id": "4",
+      "Name": "Leslys",
+      "Category": "Snack",
+      "Price": 50
+    }
+  ]
+}
